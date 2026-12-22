@@ -80,5 +80,3 @@ To understand how machine learning can be applied to industrial predictive maint
 - Feature importance analysis
 - Real-time machine monitoring using IoT sensors
 - Edge AI deployment for industrial applications
-
-*This project was developed as part of machine learning and predictive maintenance learning.*
